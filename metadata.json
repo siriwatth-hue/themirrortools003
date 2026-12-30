@@ -1,0 +1,10 @@
+{
+  "name": "Mirror Tool Pro ",
+  "description": "ระบบจัดการคลังอุปกรณ์เครื่องมือช่างอัจฉริยะ รองรับสแกน QR Code เบิก-ยืม-คืน สต็อกเรียลไทม์ ซิงค์ Google Sheets และสรุปสถิติประจำเดือน",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

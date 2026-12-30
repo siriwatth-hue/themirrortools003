@@ -1,0 +1,71 @@
+import type { Vehicle } from '../types/inventory';
+
+/**
+ * Initial sample fleet records (pure TS, safe for both Node server and Vite).
+ * Demonstrates Green (Ready), Yellow (Upcoming service), and Red (Overdue / Fault) statuses.
+ */
+export const INITIAL_VEHICLES: Vehicle[] = [
+  {
+    id: 'veh-001',
+    plateNumber: 'กข 1234',
+    name: 'รถกระบะอเนกประสงค์ Isuzu D-Max',
+    type: 'รถกระบะ',
+    department: 'ฝ่ายช่างและบำรุงรักษา',
+    lastServiceDate: '2026-10-15',
+    lastServiceMileage: 40000,
+    currentMileage: 43200,
+    serviceIntervalMonths: 6,
+    serviceIntervalKm: 10000,
+    reminderDaysBefore: 7,
+    reminderKmBefore: 500,
+    manualStatus: 'AUTO',
+    faults: [],
+    notes: 'ใช้วิ่งขนส่งเครื่องมือช่างและอุปกรณ์งานซ่อมประจำวัน',
+    lastUpdated: '2026-12-20T09:00:00.000Z',
+  },
+  {
+    id: 'veh-002',
+    plateNumber: 'ขค 5678',
+    name: 'รถตู้ขนส่งอุปกรณ์ Toyota Commuter',
+    type: 'รถตู้',
+    department: 'ฝ่ายช่วยเหลือผู้ป่วย/ชุมชน',
+    lastServiceDate: '2026-07-02',
+    lastServiceMileage: 80000,
+    currentMileage: 89650,
+    serviceIntervalMonths: 6,
+    serviceIntervalKm: 10000,
+    reminderDaysBefore: 7,
+    reminderKmBefore: 500,
+    manualStatus: 'AUTO',
+    faults: [],
+    notes: 'ใกล้ถึงรอบถ่ายน้ำมันเครื่องและตรวจระบบเบรก',
+    lastUpdated: '2026-12-22T09:00:00.000Z',
+  },
+  {
+    id: 'veh-003',
+    plateNumber: 'งจ 9012',
+    name: 'รถกู้ภัยเร็ว Ford Ranger 4x4',
+    type: 'รถกู้ภัย/ภัยพิบัติ',
+    department: 'หน่วยบรรเทาสาธารณภัย',
+    lastServiceDate: '2026-05-10',
+    lastServiceMileage: 50000,
+    currentMileage: 60450,
+    serviceIntervalMonths: 6,
+    serviceIntervalKm: 10000,
+    reminderDaysBefore: 14,
+    reminderKmBefore: 1000,
+    manualStatus: 'AUTO',
+    faults: [
+      {
+        id: 'flt-001',
+        title: 'ไฟไซเรนหลังคาด้านขวาไม่ติด',
+        description: 'ตรวจสอบเบื้องต้นพบสายไฟหลวม/ฟิวส์ขาด รอเปลี่ยนชุดรีเลย์',
+        severity: 'HIGH',
+        reportedDate: '2026-12-24',
+        status: 'OPEN',
+      },
+    ],
+    notes: 'ต้องนำเข้าศูนย์ตรวจเช็กระยะพร้อมซ่อมไฟฉุกเฉินก่อนออกปฏิบัติการ',
+    lastUpdated: '2026-12-24T11:30:00.000Z',
+  },
+];

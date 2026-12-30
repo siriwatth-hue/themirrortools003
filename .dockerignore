@@ -1,0 +1,11 @@
+node_modules
+dist
+data
+server.mjs
+.git
+.aistudio
+*.log
+.env*
+!.env.example
+coverage
+build
